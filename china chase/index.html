@@ -134,5 +134,17 @@ let msg = `Assalam-o-Alaikum! Is suit me bargaining karni hai:%0A%0A${name}%0A${
 window.open(`https://wa.me/${wa}?text=${msg}`,'_blank');
 }
 </script>
+  <style>
+#zoomBox{position:fixed;inset:0;background:rgba(0,0,0,0.9);display:none;align-items:center;justify-content:center;z-index:9999}
+#zoomBox img{max-width:95%;max-height:90%;border-radius:10px}
+#zoomBox span{position:absolute;top:15px;right:20px;color:white;font-size:35px;cursor:pointer}
+</style>
+<div id="zoomBox" onclick="this.style.display='none'"><span>X</span><img id="zoomImg"></div>
+<script>
+document.querySelectorAll('img').forEach(function(im){
+im.style.cursor='zoom-in';
+im.onclick=function(){document.getElementById('zoomImg').src=this.src;document.getElementById('zoomBox').style.display='flex';}
+});
+</script>
 </body>
 </html>
