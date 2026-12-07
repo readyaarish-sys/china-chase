@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CHINA CHASE Online Store - GirlS & Boys</title>
+<title>CHINA CHASE Online Store - Baby & Baba</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 .topbar{background:#000;color:#fff;text-align:center;padding:8px;font-size:13px}
@@ -50,17 +50,17 @@ footer img{height:70px;margin-bottom:8px}
 
 <div class="tabs">
 <button class="tab active" id="tabAll" onclick="showCat('all')">All - 19</button>
-<button class="tab" id="tabBaby" onclick="showCat('baby')">👶 GIRLS</button>
-<button class="tab" id="tabBaba" onclick="showCat('baba')">🧒 BOYS</button>
+<button class="tab" id="tabBaby" onclick="showCat('baby')">👶 BABY</button>
+<button class="tab" id="tabBaba" onclick="showCat('baba')">🧒 BABA</button>
 </div>
 
 <div id="babySection">
-<div class="section-title">👶 GIRLS Collection <span> - 9 Designs</span></div>
+<div class="section-title">👶 BABY Collection <span> - 9 Designs</span></div>
 <div class="grid" id="babyGrid"></div>
 </div>
 
 <div id="babaSection">
-<div class="section-title">🧒 BOYS Collection <span> - 10 Designs</span></div>
+<div class="section-title">🧒 BABA Collection <span> - 10 Designs</span></div>
 <div class="grid" id="babaGrid"></div>
 </div>
 
@@ -133,18 +133,6 @@ let wa = num ? "923700961303" : "923349990904";
 let msg = `Assalam-o-Alaikum! Is suit me bargaining karni hai:%0A%0A${name}%0A${price}%0A%0A Final price kya lagega?`;
 window.open(`https://wa.me/${wa}?text=${msg}`,'_blank');
 }
-</script>
-  <style>
-#zoomBox{position:fixed;inset:0;background:rgba(0,0,0,0.9);display:none;align-items:center;justify-content:center;z-index:9999}
-#zoomBox img{max-width:95%;max-height:90%;border-radius:10px}
-#zoomBox span{position:absolute;top:15px;right:20px;color:white;font-size:35px;cursor:pointer}
-</style>
-<div id="zoomBox" onclick="this.style.display='none'"><span>X</span><img id="zoomImg"></div>
-<script>
-document.querySelectorAll('img').forEach(function(im){
-im.style.cursor='zoom-in';
-im.onclick=function(){document.getElementById('zoomImg').src=this.src;document.getElementById('zoomBox').style.display='flex';}
-});
 </script>
 </body>
 </html>
